@@ -7,3 +7,10 @@
 `apt-get install cuda`  
 `echo /usr/local/cuda/lib64 > /etc/ld.so.conf.d/cuda.conf`  
 `ldconfig`  
+### 安裝 Intel Parallel Studio
+到網站下載[Intel Parallel Studio(Linux版學生授權)](https://software.intel.com/en-us/qualify-for-free-software/student)  
+註冊完後email會收到序號和下載軟體的連結，可以下載線上安裝或離線安裝版本。  
+`tar xf parallel_studio_xe_2015_update3.tar   （可能是其他的檔名）`  
+`cd parallel_studio_xe_2015_update3`  
+`./install.sh`  
+都選預設值，會將軟體安裝在/opt/intel目錄。
