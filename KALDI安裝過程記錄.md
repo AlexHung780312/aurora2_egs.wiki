@@ -14,6 +14,7 @@
 `cd parallel_studio_xe_2015_update3`  
 `./install.sh`  
 都選預設值，會將軟體安裝在/opt/intel目錄。  
-#### 設定系統搜尋lib目錄  
+##### 設定系統搜尋lib目錄  
 `echo "/opt/intel/composerxe/lib/intel64" > /etc/ld.so.conf.d/intel.conf`  
 `ldconfig`  
+##### 若不安裝Intel parallel studio，可以參考網站[廖老師網站](https://220-135-252-130.hinet-ip.hinet.net/speechwiki/index.php/Kaldi#ATLAS)安裝ATLAS
