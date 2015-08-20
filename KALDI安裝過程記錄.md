@@ -14,3 +14,6 @@
 `cd parallel_studio_xe_2015_update3`  
 `./install.sh`  
 都選預設值，會將軟體安裝在/opt/intel目錄。
+設定系統搜尋lib目錄  
+`echo "/opt/intel/composerxe/lib/intel64" > /etc/ld.so.conf.d/intel.conf`  
+`ldconfig`  
