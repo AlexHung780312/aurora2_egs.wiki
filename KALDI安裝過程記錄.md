@@ -38,3 +38,9 @@
 `echo "/opt/intel/composerxe/lib/intel64" > /etc/ld.so.conf.d/intel.conf`  
 `ldconfig`  
 ##### 若不安裝Intel parallel studio，可以參考網站[廖老師網站](https://220-135-252-130.hinet-ip.hinet.net/speechwiki/index.php/Kaldi#ATLAS)安裝ATLAS
+### 安裝Kaldi
+    apt-get install zlib1g-dev automake libtool autoconf subversion git sox  
+    下載kaldi,參考網址http://kaldi-asr.org/doc/install.html  
+    cd /usr/local  
+    git clone https://github.com/kaldi-asr/kaldi.git kaldi-trunk --origin golden  
+    cd kaldi-trunk/tools  
